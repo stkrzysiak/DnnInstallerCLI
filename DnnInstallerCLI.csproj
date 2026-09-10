@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <!-- Allow the tool to run on newer installed runtimes (net6.0 is EOL). -->
+    <RollForward>Major</RollForward>
+    <!-- Self-contained release binaries must not depend on a system ICU install. -->
+    <InvariantGlobalization>true</InvariantGlobalization>
+  </PropertyGroup>
+
+  <PropertyGroup Label="Packaging">
+    <PackAsTool>true</PackAsTool>
+    <ToolCommandName>dnn-installer</ToolCommandName>
+    <PackageId>DnnInstallerCLI</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>Steve Krzysiak</Authors>
+    <Description>CLI tool for installing and managing DNN (DotNetNuke) sites.</Description>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryUrl>https://github.com/stkrzysiak/DnnInstallerCLI</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/stkrzysiak/DnnInstallerCLI</PackageProjectUrl>
+    <PackageTags>dnn;dotnetnuke;cli;installer</PackageTags>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>
