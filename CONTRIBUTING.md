@@ -51,3 +51,11 @@ dotnet pack -c Release
 
 By contributing, you agree that your contributions are licensed under the
 [MIT License](LICENSE) that covers this project.
+
+## Releasing
+
+1. Bump `<Version>` in `DnnInstallerCLI.csproj` (semantic versioning).
+2. Move the `Unreleased` entries in `CHANGELOG.md` under a new
+   `## [x.y.z] - YYYY-MM-DD` heading, leaving `Unreleased` empty.
+3. Commit, then tag `vx.y.z` and push the tag; the Release workflow builds the
+   binaries and publishes the GitHub release.

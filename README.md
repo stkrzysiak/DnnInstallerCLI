@@ -40,6 +40,7 @@ On Windows, extract the `.zip` and run `DnnInstallerCLI.exe`.
 dnn-installer install <site-name> [options]   Install a new DNN site
 dnn-installer list                            List installed sites
 dnn-installer remove <site-name>              Remove a site
+dnn-installer version                         Print the version
 dnn-installer help                            Show help
 ```
 
