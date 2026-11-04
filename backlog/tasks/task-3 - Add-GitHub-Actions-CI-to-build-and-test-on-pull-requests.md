@@ -1,9 +1,10 @@
 ---
 id: TASK-3
 title: Add GitHub Actions CI to build and test on pull requests
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-08-22 01:30'
+updated_date: '2026-11-04 21:10'
 labels:
   - 'difficulty:easy'
 dependencies: []
@@ -23,3 +24,9 @@ The repo has no CI. Add a GitHub Actions workflow that restores, builds, and run
 - [ ] #2 The workflow fails the check when the build or any test fails
 - [ ] #3 A .gitignore excludes bin/, obj/, and IDE artifacts
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Repo created public at github.com/stkrzysiak/DnnInstallerCLI (MIT, README already advertised this URL) and pushed. ci.yml builds + runs dotnet test on push/PR; first run green 2026-11-04.
+<!-- SECTION:NOTES:END -->
