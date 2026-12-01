@@ -4,8 +4,10 @@ title: Implement real DNN site installation in the install command
 status: To Do
 assignee: []
 created_date: '2026-08-22 01:29'
+updated_date: '2026-12-01 17:10'
 labels:
   - 'difficulty:hard'
+  - 'agent:new'
 dependencies: []
 type: feature
 ordinal: 1000
