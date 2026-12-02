@@ -1,13 +1,14 @@
 ---
 id: TASK-1
 title: Implement real DNN site installation in the install command
-status: To Do
+status: In Progress
 assignee: []
 created_date: '2026-08-22 01:29'
-updated_date: '2026-12-02 19:00'
+updated_date: '2026-12-02 19:05'
 labels:
   - 'difficulty:hard'
   - 'agent:tier1'
+  - 'agent:running:cloud-1'
 dependencies: []
 type: feature
 ordinal: 1000
