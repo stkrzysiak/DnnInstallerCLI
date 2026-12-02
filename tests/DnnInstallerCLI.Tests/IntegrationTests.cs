@@ -40,12 +40,26 @@ public class IntegrationTests
     }
 
     [Fact]
-    public void Install_Stub_ReportsParsedArguments()
+    public void Install_CreatesConfiguredSite()
     {
-        var r = RunCli("install", "demo", "--database", "sqlserver", "--server", "web01");
+        using var t = new TestPackage();
+        var r = RunCli("install", "demo", "--database", "sqlserver", "--server", "web01",
+            "--package", t.Zip, "--path", t.Root);
         Assert.Equal(0, r.ExitCode);
         Assert.Contains("Installing DNN site: demo", r.Stdout);
         Assert.Contains("Server: web01", r.Stdout);
+        Assert.True(File.Exists(Path.Combine(t.Root, "demo", "Default.aspx")));
+        Assert.Contains("Data Source=web01", t.SiteConnectionString("demo"));
+    }
+
+    [Fact]
+    public void Install_Duplicate_ExitsOne()
+    {
+        using var t = new TestPackage();
+        Assert.Equal(0, RunCli("install", "demo", "--package", t.Zip, "--path", t.Root).ExitCode);
+        var r = RunCli("install", "demo", "--package", t.Zip, "--path", t.Root);
+        Assert.Equal(1, r.ExitCode);
+        Assert.Contains("already exists", r.Stderr);
     }
 
     [Fact]
