@@ -1,14 +1,13 @@
 ---
 id: TASK-1
 title: Implement real DNN site installation in the install command
-status: In Progress
+status: To Do
 assignee: []
 created_date: '2026-08-22 01:29'
-updated_date: '2026-12-02 18:30'
+updated_date: '2026-12-02 19:00'
 labels:
   - 'difficulty:hard'
-  - 'agent:new'
-  - 'agent:running:pro2000'
+  - 'agent:tier1'
 dependencies: []
 type: feature
 ordinal: 1000
@@ -28,3 +27,10 @@ The install command currently only prints its parsed arguments and a placeholder
 - [ ] #4 Failures (network, permissions, duplicate site name) exit non-zero with a clear error message
 - [ ] #5 Help text reflects the implemented options
 <!-- AC:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Agent attempt 2026-12-02T14:00:12 -- tier=new worker=pro2000 elapsed=1800s turns=None outcome=timeout branch=agent/TASK-1-new
+wall-clock budget exceeded
+<!-- SECTION:NOTES:END -->
