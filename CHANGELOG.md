@@ -9,6 +9,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 
+- `install` now performs a real installation: downloads the DNN Platform
+  install zip (`--dnn-version`, default 9.13.7) or uses `--package`, extracts
+  it into `--path/<site-name>`, and writes the SiteSqlServer connection string
+  (from `--server`, `--db-name`, `--db-user`/`--db-password`, or
+  `--connection-string`) into `web.config`. `--verify-db` checks the database
+  server is reachable. Failures exit 1 with a clear error and clean up.
 - `version` / `--version` command printing the semantic version.
 - xUnit test project (`tests/DnnInstallerCLI.Tests`): unit coverage of command
   dispatch and argument parsing, plus integration tests running the built CLI.
